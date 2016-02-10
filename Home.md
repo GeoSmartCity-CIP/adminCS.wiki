@@ -1,3 +1,3 @@
-Welcome to the adminCS wiki!
+**adminCS** is an administration platform for crowd-sourcing application.
 
 [Project design](Project design)
